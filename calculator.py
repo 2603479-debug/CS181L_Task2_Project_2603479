@@ -10,3 +10,15 @@ percentage = (total / 300) * 100
 
 print("Total Marks:", total)
 print("Percentage:", round(percentage, 2), "%")
+if percentage >= 80:
+    grade = "A"
+elif percentage >= 70:
+    grade = "B"
+elif percentage >= 60:
+    grade = "C"
+elif percentage >= 50:
+    grade = "D"
+else:
+    grade = "F"
+
+print("Grade:", grade)
