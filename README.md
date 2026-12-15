@@ -11,3 +11,8 @@ python calculator.py
 
 ## Purpose
 To demonstrate Git version control and GitHub synchronization.
+## Remote Update
+
+This project now supports percentage and grade calculation.
+This section was added directly on GitHub to demonstrate
+remote repository synchronization.
