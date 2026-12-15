@@ -22,3 +22,7 @@ else:
     grade = "F"
 
 print("Grade:", grade)
+if min(marks1, marks2, marks3) >= 50:
+    print("Result: PASS")
+else:
+    print("Result: FAIL")
